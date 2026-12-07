@@ -4,10 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "LuBan-Meter"
-version = "1.0.1"
+version = "1.0.2"
 description = "Modular benchmark toolkit for multiple AI hardware environments"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
 dependencies = [
   "httpx>=0.28.1,<0.29",
   "croniter>=6,<7",
@@ -48,7 +49,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 79
-target-version = "py312"
+target-version = "py311"
 src = ["src", "tests"]
 
 [tool.ruff.lint]
